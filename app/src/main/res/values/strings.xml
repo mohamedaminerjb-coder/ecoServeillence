@@ -1,0 +1,31 @@
+<resources>
+    <string name="app_name">EcoSurveillance</string>
+    <string name="menu_language">Language</string>
+    <string name="lang_en">English</string>
+    <string name="lang_fr">Français</string>
+    <string name="species_list_title">Species</string>
+    <string name="add_species">Add species</string>
+    <string name="name">Name</string>
+    <string name="status">Conservation status</string>
+    <string name="estimated_population">Estimated population</string>
+    <string name="temp_min">Min temperature (°C)</string>
+    <string name="temp_max">Max temperature (°C)</string>
+    <string name="humidity_min">Min humidity (%)</string>
+    <string name="humidity_max">Max humidity (%)</string>
+    <string name="latitude">Latitude</string>
+    <string name="longitude">Longitude</string>
+    <string name="address">Address</string>
+    <string name="save">Save</string>
+    <string name="cancel">Cancel</string>
+    <string name="validation_error">Please verify required fields and ranges.</string>
+    <string name="insert_demo_data">Insert demo data</string>
+    <string name="use_gps">Use GPS</string>
+    <string name="use_sensors">Use sensors</string>
+    <string name="observation">Observation</string>
+    <string name="habitat">Habitat</string>
+    <string name="edit">Edit</string>
+    <string name="search_species">Search species</string>
+    <string name="no_sensor">Sensors unavailable</string>
+    <string name="no_location">Location not available</string>
+    <string name="permission_denied">Permission denied</string>
+</resources>

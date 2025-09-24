@@ -1,0 +1,11 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <style name="Base.Theme.EcoSurveillance" parent="Theme.Material3.Light.NoActionBar">
+        <item name="colorPrimary">@color/eco_primary</item>
+        <item name="colorOnPrimary">@color/eco_on_primary</item>
+        <item name="colorSecondary">@color/eco_secondary</item>
+        <item name="colorOnSecondary">@color/eco_on_secondary</item>
+        <item name="android:statusBarColor">@color/eco_surface</item>
+        <item name="android:navigationBarColor">@color/eco_surface</item>
+        <item name="android:windowBackground">@color/eco_background</item>
+    </style>
+</resources>
